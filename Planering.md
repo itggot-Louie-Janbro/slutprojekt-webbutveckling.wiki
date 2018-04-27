@@ -1,5 +1,6 @@
 ## Turisthemsida för Uzbekistan
 
+[Bilder](https://github.com/itggot-Louie-Janbro/slutprojekt-webbutveckling/tree/master/%5BMAPPSTRUKTUR%5D/misc)
 ### Översiktlig beskrivning
 Jag ska skapa en turisthemsida för Uzbekistan där man kan läsa om sevärdheter, kolla på hotell och transportation som flyg, biluthyrning, tåg osv.
 
