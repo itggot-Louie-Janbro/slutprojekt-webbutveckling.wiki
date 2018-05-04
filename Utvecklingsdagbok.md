@@ -26,3 +26,17 @@ Jag hade svårt att skriva självaste planeringen då jag inte riktigt var helt 
 
 ### Vad ska jag göra nästa gång?
 Nästa gång ska jag faktiskt börja jobba med koden, först tänker jag fixa så att jag har stasis redo innan jag faktiskt börjar skapa hemsidan utefter min planering.
+
+## 2018-04-27
+
+### Vad har jag gjort idag?
+Jag började på självaste hemsidan och fixade min mappstruktur och kod så att jag hade stasis på hemsidan, sedan började jag arbeta med min layout och under resten av lektionen gjorde jag klart headern till hemsidan.
+
+### Vad gick bra?
+Uppbyggningen av stasis och sedan griden av layouten gick väldigt smidigt, utan några större problem.
+
+### Vad gick mindre bra?
+Det svåra var att få sina olika element på headern att vara precis var man vill ha dem. Sedan hade jag svårt att få en icon jag hade att komma på rätt ställe, detta satt jag med länge.
+
+### Vad ska jag göra nästa gång?
+Nästa gång ska jag nu när jag gjort klart layouten börja arbeta på de olika sidorna som ska ingå i projektet. Jag tänker att jag ska börja med home-sidan, sedan ska jag också försöka jobba med bildbehandling i photoshop.
