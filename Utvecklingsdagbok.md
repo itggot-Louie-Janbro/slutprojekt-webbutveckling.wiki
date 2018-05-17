@@ -40,3 +40,17 @@ Det svåra var att få sina olika element på headern att vara precis var man vi
 
 ### Vad ska jag göra nästa gång?
 Nästa gång ska jag nu när jag gjort klart layouten börja arbeta på de olika sidorna som ska ingå i projektet. Jag tänker att jag ska börja med home-sidan, sedan ska jag också försöka jobba med bildbehandling i photoshop.
+
+## 2018-05-17
+
+### Vad har jag gjort idag?
+Idag gjorde jag i stort sätt klart layouten (förutom några javaskript saker jag måste lägga till), sedan har jag börjat på och nästan gjort klart min första sida (home-sidan). Där har jag också photoshoppat flera bilder ihop och lagt på sidan.
+
+### Vad gick bra?
+Avklarningen av layouten gick bra, sedan fick jag gridsystemet snabbt klart och började lägga till mina element på home-sidan. Jag hann med mycket idag.
+
+### Vad gick mindre bra?
+Självaste bildredigeringen av mina bilder gick mindre bra och tog ganska lång tid att fungera på grund av att jag inte kan så mycket om photoshop och har glömt en del då det var länge sedan jag sist jobbade med det. 
+
+### Vad ska jag göra nästa gång?
+Nästa gång ska jag göra klart home-sidan, börja arbeta på hotel-sidan och förhoppningsvis börja implementera lite javaskript på min hemsida.
