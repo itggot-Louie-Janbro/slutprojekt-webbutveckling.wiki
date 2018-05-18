@@ -54,3 +54,14 @@ Självaste bildredigeringen av mina bilder gick mindre bra och tog ganska lång 
 
 ### Vad ska jag göra nästa gång?
 Nästa gång ska jag göra klart home-sidan, börja arbeta på hotel-sidan och förhoppningsvis börja implementera lite javaskript på min hemsida.
+
+## 2018-05-18
+
+### Vad har jag gjort idag?
+Idag gjorde jag klart min home-sida som jag sedan också döpte om till min index-sida. Sedan började jag på min hotel-sida och han klart med att implementera griden och några divs. Jag gjorde också några generella förbättringar till min layout. Jag tittade på javaskriptelement att lägga till men hann inte skriva några.
+
+### Vad gick bra/dåligt?
+Avklarningen och problemfixningen av index-sidan gick generellt ganska bra då allt gick fort utan några större problem. Uppstartningen och implementationen av gridet på hotel-sidan. Det som inte gick bra var mina försök att implementera javaskriptelement på sidan då jag inte hade mycket förståelse i hur jag gör det.
+
+### Vad ska jag göra nästa gång?
+Nästa gång ska jag fortsätta arbeta med hotel-sidan för att bli klar med den så snabbt som möjligt. Sedan ska jag igen försöka implementera javaskriptelement i form av en drop-downmeny.
