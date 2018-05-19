@@ -65,3 +65,11 @@ Avklarningen och problemfixningen av index-sidan gick generellt ganska bra då a
 
 ### Vad ska jag göra nästa gång?
 Nästa gång ska jag fortsätta arbeta med hotel-sidan för att bli klar med den så snabbt som möjligt. Sedan ska jag igen försöka implementera javaskriptelement i form av en drop-downmeny.
+
+## 2018-05-19
+
+### Vad har jag gjort idag?
+Idag kom jag ganska långt på hotellsidan och är i stort sett klar med den. Jag började också implementera javskript på min layout och denna gången gick det ganska bra. Jag lyckades med att implementera en knapp där ett sökfält visar sig när man trycker på den. Sedan har jag också lyckats med en meny som visar sig när man hoverar på en knapp i headern.
+
+### Vad gick bra/dåligt?
+Det som gick bra var byggningen av hotellsidan, allt gick smidigt. Jag var tvungen att redigera min plan för hotellsidan då jag märkte att antalet rader och divs inte fungerade bra på hemsidan. Det som gick dåligt 
