@@ -1,4 +1,4 @@
-## Turisthemsida för Uzbekista
+## Turisthemsida för Uzbekistan
 
 [Bilder](https://github.com/itggot-Louie-Janbro/slutprojekt-webbutveckling/tree/master/%5BMAPPSTRUKTUR%5D/misc)
 ### Översiktlig beskrivning
