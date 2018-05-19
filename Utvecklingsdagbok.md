@@ -72,4 +72,7 @@ Nästa gång ska jag fortsätta arbeta med hotel-sidan för att bli klar med den
 Idag kom jag ganska långt på hotellsidan och är i stort sett klar med den. Jag började också implementera javskript på min layout och denna gången gick det ganska bra. Jag lyckades med att implementera en knapp där ett sökfält visar sig när man trycker på den. Sedan har jag också lyckats med en meny som visar sig när man hoverar på en knapp i headern.
 
 ### Vad gick bra/dåligt?
-Det som gick bra var byggningen av hotellsidan, allt gick smidigt. Jag var tvungen att redigera min plan för hotellsidan då jag märkte att antalet rader och divs inte fungerade bra på hemsidan. Det som gick dåligt 
+Det som gick bra var byggningen av hotellsidan, allt gick smidigt. Jag var tvungen att redigera min plan för hotellsidan då jag märkte att antalet rader och divs inte fungerade bra på hemsidan. Det som var jobbigt var att få javaskriptet att fungera på det sättet jag ville då jag inte har mycket erfarenhet med det, ändå fick jag det att fungera till slut.
+
+### Vad ska jag göra nästa gång?
+Nästa gång ska jag fortsätta implementationen av javaskriptet och sedan fortsätta till min tredje sida vilket kommer vara tours-sidan. Sedan ska jag också försöka hinna med att börja på mobilversionen av mina sidor.
