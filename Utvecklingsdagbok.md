@@ -76,3 +76,15 @@ Det som gick bra var byggningen av hotellsidan, allt gick smidigt. Jag var tvung
 
 ### Vad ska jag göra nästa gång?
 Nästa gång ska jag fortsätta implementationen av javaskriptet och sedan fortsätta till min tredje sida vilket kommer vara tours-sidan. Sedan ska jag också försöka hinna med att börja på mobilversionen av mina sidor.
+
+## 2018-05-23
+
+### Vad har jag gjort idag?
+Idag har jag fortsattes implementationen av javaskript vilket resulterade i att har nu tre fungerande dropdown menyer.
+Jag började arbeta och har i stort sett blivit klar med min tourssida där jag har implementerat några ikoner. Dessutom har jag också på ett icke-destruktivt sätt redigerat några bilder med photoshop.
+
+### Vad gick bra/dåligt?
+Skapandet av tours-sidan gick mycket bra så att jag hann göra mycket på den. Min vidare implementation av javaskript i min layout gick också bra då jag kunde i stort sett nästan helt kopiera det jag gjort innan för att få nya menyer i layouten. Photoshoppandet gick inte bra då jag har väldigt svårt för programmet och fick sitta med det väldigt länge för att få en bild gjord.
+
+### Vad ska jag göra nästa gång?
+Nästa gång tänker jag börja arbeta på mobilversionen av hemsidan. Specifikt att jag vill mobilanpassa min layout, och efter det tänker jag börja arbeta med de individuella sidorna. Jag tänker också försöka fixa bättre ordning på mina bildfiler då jag inte riktig har bra struktur på dem i nuläget.
