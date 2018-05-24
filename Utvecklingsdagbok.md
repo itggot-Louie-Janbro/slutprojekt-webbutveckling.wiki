@@ -88,3 +88,14 @@ Skapandet av tours-sidan gick mycket bra så att jag hann göra mycket på den. 
 
 ### Vad ska jag göra nästa gång?
 Nästa gång tänker jag börja arbeta på mobilversionen av hemsidan. Specifikt att jag vill mobilanpassa min layout, och efter det tänker jag börja arbeta med de individuella sidorna. Jag tänker också försöka fixa bättre ordning på mina bildfiler då jag inte riktig har bra struktur på dem i nuläget.
+
+## 2018-05-24
+
+### Vad har jag gjort idag?
+Idag har jag helt och hållet mobilanpassat layouten samt alla sidorna. Jag har också förbättrat min tours-sida genom att lägga till en interaktiv och funktionell google maps embeddning. Dessutom har jag implementerat javaskript för mobilversionen av layouten.
+
+### Vad gick bra/dåligt?
+Jag hann med väldigt mycket idag och jag känner att det var en väldigt bra och produktiv dag. Mobilanpassningen av mina sidor var förvånadsfullt enkelt och gick snabbt, anpassningen av headern i min layout var lite svårare men gick ändå utan problem. Det som gick mindre bra var min implementation av javaskript i form av en meny på mobilversionen av min layout header, jag fick testa många olika saker för att få det att fungera men jag är fortfarande inte helt nöjd med hur den ser ut.
+
+### Vad ska jag göra nästa gång?
+Jag är nästan klar med hemsidan nu men det finns en del saker jag måste finslipa. Exempelvis är min hotellsida fylld med 9 identiska hotell. Sedan har mina menyer på desktopversionen av min layout header inget innehåll, så det kommer jag att fixa också. Sedan kommer jag (om jag har tid) försöka lägga till en till sida (destinations) för att runda av denna hemsida, på den sidan vill jag implementera ett avancerat domskript.
