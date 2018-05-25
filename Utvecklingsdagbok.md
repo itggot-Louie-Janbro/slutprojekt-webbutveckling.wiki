@@ -99,3 +99,14 @@ Jag hann med väldigt mycket idag och jag känner att det var en väldigt bra oc
 
 ### Vad ska jag göra nästa gång?
 Jag är nästan klar med hemsidan nu men det finns en del saker jag måste finslipa. Exempelvis är min hotellsida fylld med 9 identiska hotell. Sedan har mina menyer på desktopversionen av min layout header inget innehåll, så det kommer jag att fixa också. Sedan kommer jag (om jag har tid) försöka lägga till en till sida (destinations) för att runda av denna hemsida, på den sidan vill jag implementera ett avancerat domskript.
+
+## 2018-05-25
+
+### Vad har jag gjort idag?
+Idag har jag finslipat detaljerna på min hemsida. Jag har lagt in innehåll på alla mina desktop_menyer. Jag har också fixat min filstruktur när det kommer till bilder så att det är mer organiserat. Dessutom har jag arbetat med photoshop och har där skapat en bild som kanske ökar mitt betyg inom bildredigering till ett A. Jag tänkte jobba på att implemetera mer avancerade javaskript men som jag har förstått nu har jag redan javaskript på A-nivå.
+
+### Vad gick bra/dåligt?
+Photoshoppningen av bilden med flera lagermaskar och justeringsmaskar gick för en gångs skull ganska bra och jag tror att jag har fått en bild till A-nivå nu. Finslipningen av flera aspekter på min hemsida gick också ganska bra och jag stötte inte på några problem. Det som var dåligt idag var tempot på mitt arbete, jag tycker att jag inte riktig var speciellt snabb och att jag inte riktigt hann med så mycket idag särskilt om man jämför med igår.
+
+### Vad ska jag göra nästa gång?
+Inget då idag är inlämningsdeadlinen.
